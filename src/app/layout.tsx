@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "CV Interview Question Generator",
-  description: "Upload a resume PDF and generate likely interview questions.",
+  title: "简历面试题生成器 | CV Interview Generator",
+  description: "上传简历 PDF，生成面试问题、参考答案与解析。",
 };
 
 export default function RootLayout({
@@ -12,7 +12,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="zh-CN">
       <body>{children}</body>
     </html>
   );
